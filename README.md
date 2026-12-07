@@ -18,6 +18,7 @@ I'm a final-year Telecom Engineering student at Universidad del Cauca transition
 I work at the intersection of data engineering, machine learning, and LLM integration. My telecom background gives me hands-on experience with networked systems and real-world data — context that's rare in candidates coming purely from CS or math.
 
 📫 **guillerzuniga@unicauca.edu.co** &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/guillermo-zuniga-segura) &nbsp;|&nbsp; 🌐 [Portfolio](https://guillermo-zuniga.netlify.app)
+
 ---
 
 ## 🛠️ Featured Projects
@@ -90,6 +91,7 @@ I work at the intersection of data engineering, machine learning, and LLM integr
 </p>
 
 **Also working with:** FastAPI · LangGraph · Docker · Hugging Face · Streamlit · Plotly · D3.js · SQLite · OpenRouter API · ntfy.sh · GitHub
+
 ---
 
 ## 📜 Certifications
