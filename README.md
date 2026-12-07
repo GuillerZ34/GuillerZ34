@@ -17,11 +17,24 @@ I'm a final-year Telecom Engineering student at Universidad del Cauca transition
 
 I work at the intersection of data engineering, machine learning, and LLM integration. My telecom background gives me hands-on experience with networked systems and real-world data — context that's rare in candidates coming purely from CS or math.
 
-📫 **guillerzuniga@unicauca.edu.co** &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/guillermo-zuniga-segura)
-
+📫 **guillerzuniga@unicauca.edu.co** &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/guillermo-zuniga-segura) &nbsp;|&nbsp; 🌐 [Portfolio](https://guillermo-zuniga.netlify.app)
 ---
 
 ## 🛠️ Featured Projects
+
+### 🧭 Request Triage — Fine-Tuned Small Language Model
+> End-to-end system that turns customer messages into structured JSON, with a live demo
+
+- Generated and validated ~1,000 synthetic examples with a teacher LLM and reviewed a 100-message test set by hand
+- Fine-tuned **Qwen2.5-0.5B** with **LoRA** (4 min on a free GPU) and compared it with a 550B LLM baseline: **81% vs 78% exact match**, 100% valid JSON (differences within noise at n=100; limitations documented)
+- Served on CPU with **FastAPI**; rule layer for deterministic checks and a **LangGraph** human-approval workflow
+- **Docker** build and 33 automated tests run in **GitHub Actions** CI
+
+**Stack:** `Python` `PyTorch` `PEFT / LoRA` `FastAPI` `LangGraph` `Pydantic` `Docker` `GitHub Actions`
+
+🔗 [View Repository](https://github.com/GuillerZ34/slm-request-triage) &nbsp;|&nbsp; 🚀 [Live Demo](https://huggingface.co/spaces/guillez34/request-triage-slm)
+
+---
 
 ### 🔀 PRISM — PPO Routing with Intelligent SLM-driven Reward Modulation for SDN
 > Undergraduate thesis work combining Deep Reinforcement Learning with fine-tuned Small Language Models for adaptive network routing — *in progress*
@@ -76,8 +89,7 @@ I work at the intersection of data engineering, machine learning, and LLM integr
   <code><img height="45" src="https://www.vectorlogo.zone/logos/firebase/firebase-ar21.svg" alt="Firebase"></code>
 </p>
 
-**Also working with:** Streamlit · Plotly · D3.js · SQLite · OpenRouter API · ntfy.sh · GitHub
-
+**Also working with:** FastAPI · LangGraph · Docker · Hugging Face · Streamlit · Plotly · D3.js · SQLite · OpenRouter API · ntfy.sh · GitHub
 ---
 
 ## 📜 Certifications
